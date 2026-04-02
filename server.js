@@ -184,7 +184,7 @@ async function fetchOrderbook(ticker) {
 // ═══════════════════════════════════════════════════════════════
 
 const gapTracker = {};
-const GAP_PERSISTENCE_MS = 2500; // Gap must persist 2.5 seconds
+const GAP_PERSISTENCE_MS = 0500; // Gap must persist 0.5 seconds
 
 function trackGap(gapId, spread) {
   if (!gapTracker[gapId]) {
